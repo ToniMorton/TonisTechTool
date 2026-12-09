@@ -20,7 +20,7 @@ to use this tool from any system (with admin perms)
 
 use the following command.
 ```
-powershell -C "irm 'https://raw.githubusercontent.com/ToniMorton/TonisTechTool/refs/heads/main/updater.ps1' | iex"
+powershell -C "irm 'https://raw.githubusercontent.com/ToniMorton/TonisTechTool/main/updater.ps1' | iex"
 ```
 <b>NOTE: Windows defender may classify this updater/command as malware. it is not. it is the behavour of it (downloading a EXE and starting it) that is flagged!</b>
 
