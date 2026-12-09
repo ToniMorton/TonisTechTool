@@ -22,3 +22,4 @@ use the following command.
 ```
 powershell -NoP -Ep Bypass -C "irm 'https://raw.githubusercontent.com/ToniMorton/TonisTechTool/refs/heads/main/updater.ps1' | iex"
 ```
+<b>NOTE: Windows defender may classify this updater as malware. it is not. it is the behavour of it (downloading a EXE and starting it) that is flagged!</b>
