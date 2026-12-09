@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
 # Configuration
-$AppUrl       = 'https://github.com/ToniMorton/TonisTechTool/releases/download/v2.0/TonisTechTool.exe
+$AppUrl       = 'https://github.com/ToniMorton/TonisTechTool/releases/download/v2.0/TonisTechTool.exe'
 $ExpectedHash = 'c727263b5d9a3da86965f34506208c78cd8a5d9760412164acaa14b37b7e78b9'
 $DestDir      = Join-Path $env:LOCALAPPDATA 'TonisTechTool\Binaries'
 $DestPath     = Join-Path $DestDir 'TonisTechTool.exe'
