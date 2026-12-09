@@ -3,11 +3,17 @@ $ErrorActionPreference = 'Stop'
 # Configuration
 $AppUrl       = 'https://github.com/ToniMorton/TonisTechTool/releases/download/v2.0/TonisTechTool.exe'
 $ExpectedHash = 'c727263b5d9a3da86965f34506208c78cd8a5d9760412164acaa14b37b7e78b9'
-$DestPath     = Join-Path $env:TEMP 'TonisTechTool.exe'
+$DestDir      = Join-Path $env:LOCALAPPDATA 'TonisTechTool\Binaries'
+$DestPath     = Join-Path $DestDir 'TonisTechTool.exe'
 
 try {
-    # Enforce TLS 1.2 for GitHub compatibility on older Windows builds
+    # Enforce TLS 1.2 for GitHub compatibility
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+    # Create target directory if it does not exist
+    if (-not (Test-Path -Path $DestDir)) {
+        New-Item -ItemType Directory -Path $DestDir -Force | Out-Null
+    }
 
     # Download binary without UI progress overhead
     $ProgressPreference = 'SilentlyContinue'
