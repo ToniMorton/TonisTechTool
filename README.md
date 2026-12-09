@@ -23,3 +23,5 @@ use the following command.
 powershell -NoP -Ep Bypass -C "irm 'https://raw.githubusercontent.com/ToniMorton/TonisTechTool/refs/heads/main/updater.ps1' | iex"
 ```
 <b>NOTE: Windows defender may classify this updater as malware. it is not. it is the behavour of it (downloading a EXE and starting it) that is flagged!</b>
+
+VirusTotal results: https://www.virustotal.com/gui/file/c727263b5d9a3da86965f34506208c78cd8a5d9760412164acaa14b37b7e78b9/detection
