@@ -2,13 +2,13 @@
 
 Bundled applications:
 
-Hitman Pro
-Malwarebytes installer
-Process Explorer
-Revo Uninstaller
-GPU-Z
-CoreTemp
-AppReadWriteCounter
+- Hitman Pro
+- Malwarebytes installer
+- Process Explorer
+- Revo Uninstaller
+- GPU-Z
+- CoreTemp
+- AppReadWriteCounter
 
 Other features:
 
